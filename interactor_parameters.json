@@ -1,0 +1,195 @@
+{
+  "keywords": {
+    "none of the above": [],
+    "not now": [],
+    "get code": [],
+    "approv": [],
+    "509-6730": [],
+    "read": ["already"],
+    "scan": ["photo", "layout", "qr code"],
+    "//scan_ban": ["mo_scanner_photo", "scan_layout_with_ic"],
+    "resend": [],
+    "woman": [],
+    "women": [],
+    "female": [],
+    "global": [],
+    "sajjad": [],
+    "country": [],
+    "canada": [],
+    "quebec": [],
+    "18": ["188"],
+    "skip": [],
+    "start": [
+      "startup",
+      "pwd",
+      "login",
+      "log in",
+      "starttls"
+    ],
+    "agree": [
+      "disagree","agreement","agree_tips"
+    ],
+    "next": [],
+    "allow": [
+      "disallow"
+    ],
+    "proceed": [],
+    "forward": [],
+    "continue": [
+      "continue with"
+    ],
+    "confirm": [],
+    "accept": [
+      "not accept"
+    ],
+    "checkbox": [
+      "checkbox_click_area"
+    ],
+    "check": [],
+    "without": [],
+
+    "sign": [
+      "help",
+      "can"
+    ],
+    "login": [
+      "help",
+      "can",
+      "facebook",
+      "google",
+      "sms",
+      "agreement",
+      "setting",
+      "forget",
+      "feedback"
+    ],
+    "log in": [
+      "help",
+      "can",
+      "facebook",
+      "google",
+      "sms",
+      "agreement",
+      "setting",
+      "forget",
+      "feedback"
+    ],
+    "sign in": [
+      "help",
+      "can",
+      "facebook",
+      "google",
+      "sms",
+      "agreement",
+      "setting",
+      "forget",
+      "feedback"
+    ],
+
+    "manual": [],
+    "advance":[],
+    "toggle": [],
+    "details": [],
+
+    "register": [],
+
+    "enable": [],
+    "submit": [],
+    "retry": [],
+    "again": [],
+    "current": [],
+    "i don": [],
+    "find": [],
+    "guest": [],
+    "ok": [
+      "facebook",
+      "book",
+      "look"
+    ],
+    "test": [],
+    "done": [],
+    "use": [
+      "user"
+    ],
+    "go": [
+      "forgot",
+      "good",
+      "google",
+      "bind_phone",
+      "logo",
+      "back"
+    ],
+    "an account": [],
+
+    "other": ["other hand"],
+    "account": ["del", "clear", "pwd", "password"],
+    "mail_": ["email", "empty"],
+    "domain": [],
+    "mailset": [],
+
+    "generic": [],
+    "outlook": [],
+    "office365": [],
+    "hotmail": [],
+    "icloud": [],
+    "yandex": [],
+    "gmail.com": [],
+    "google": ["share"],
+    "yahoo": [],
+
+    "later": [],
+    "comment": [],
+    "quick": [],
+    "close": [],
+    "send": [],
+    "english": [],
+    "dismiss": [],
+    "cancel": ["pwd", "username", "input"],
+    "failed": ["pwd", "username", "input"],
+    "great": [],
+
+    "navigation": [],
+    "navigate": [],
+
+    "never": [],
+    "back": [],
+
+    "setting": [],
+    "free": [],
+    "limit": [],
+    "tap": [],
+    "click": [],
+
+    "icon": [],
+    "image": []
+  },
+  "input": {
+    "password": ["P4ss@88888888", "sms"],
+    "pwd": ["P4ss@88888888", "sms"],
+    "username": ["test@mail.ustc.edu.cn", "port", "server", "sms"],
+    "account": ["test@mail.ustc.edu.cn", "port", "server", "host"],
+    "email": ["test@mail.ustc.edu.cn", "port", "server", "host"],
+    "e-mail": ["test@mail.ustc.edu.cn", "port", "server", "host"],
+    "imap_host": "mail.ustc.edu.cn",
+    "smtp_host": "mail.ustc.edu.cn",
+    "mobile number": "+88888888888",
+    "sms-username": "18888888888",
+    "phone number": "18888888888",
+    "phone": "9158888888",
+    "sms-password": "918888",
+    "code": "918888",
+    "login": "test@mail.ustc.edu.cn",
+    "host": ["mail.ustc.edu.cn", "port", "imap", "smtp", "pop"],
+    "server": ["mail.ustc.edu.cn", "port", "imap", "smtp", "pop"],
+    "imap": ["mail.ustc.edu.cn", "port", "prefix"],
+    "smtp": ["mail.ustc.edu.cn", "port", "prefix"],
+    "pop": ["mail.ustc.edu.cn", "port", "prefix"],
+    "name": "admin88888888",
+    "pin": "1370",
+    "city": "Montreal",
+    "id": "9188888888",
+    "How old": "45",
+    "YYYY": "1991",
+    "search": "search88888888"
+  }
+}
